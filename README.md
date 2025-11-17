@@ -14,9 +14,9 @@ Obs: os comandos e as ferramentas utilizadas nesse projeto são realizada afins 
 <img width="959" height="514" alt="image" src="https://github.com/user-attachments/assets/b7785d49-20bc-476c-b5d8-b4430f483a02" />
 Obs: Após comando IFCONFIG, foi identificado IP Alvo: 192.168.56.103
 
-    1° Parte: Com IP do alvo, irei realizar o teste de PING e fazer varredura com NMAP para saber quais serviços estão disponiveis: tanto a porta como a versão do serviço.
+    1° Parte: Com IP do alvo, irei realizar o teste de PING e fazer varredura com NMAP para saber quais serviços estão disponiveis:tanto a porta como a versão do serviço.
   
-  1° Comando ping: ping -c 3 (IP ALVO)
+ 1° Comando ping: ping -c 3 (IP ALVO)
  
 <img width="502" height="238" alt="image" src="https://github.com/user-attachments/assets/a9d7ef99-32fe-4a5e-b5a2-92c73137bb8d" />
 
